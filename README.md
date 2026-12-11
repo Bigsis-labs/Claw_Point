@@ -137,8 +137,8 @@ src/
 ### Run locally
 
 ```bash
-git clone <your-repo-url>
-cd claw-point
+git clone https://github.com/Bigsis-labs/Claw_Point.git
+cd Claw_Point
 npm install
 npm run dev
 netlify link    # connect to your Netlify project
