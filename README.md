@@ -8,6 +8,7 @@ customer and get scored on the transcript.
 **Customer-support training simulator, with Ashter the mascot as your coach.**
 
 Mascot: **Ashter**, a 2D coach character who narrates feedback and remarks on score trends.
+
 🔗 **Live app:** [claw-point.netlify.app](https://claw-point.netlify.app)
 
 ## Features
